@@ -1,0 +1,58 @@
+{
+  "name": "dsh-deepseek-mascot",
+  "version": "1.0.0",
+  "description": "A whale companion for DeepSeek Harness: it floats in the app window, sits on your Windows desktop, and reacts to what the session is doing.",
+  "type": "module",
+  "license": "MIT",
+  "author": "makhukovdima-creator",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/makhukovdima-creator/dsh-deepseek-mascot.git"
+  },
+  "homepage": "https://github.com/makhukovdima-creator/dsh-deepseek-mascot#readme",
+  "bugs": {
+    "url": "https://github.com/makhukovdima-creator/dsh-deepseek-mascot/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek",
+    "deepseek-harness",
+    "mascot",
+    "desktop-pet",
+    "whale",
+    "overlay",
+    "fun",
+    "cordis"
+  ],
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "pet.ps1",
+    "cordis.patch.yml",
+    "locale/",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}
